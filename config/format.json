@@ -1,0 +1,76 @@
+{
+  "source_note": "config/Требования к оформлению документов.md",
+  "page": {
+    "width_mm": 210,
+    "height_mm": 297
+  },
+  "margins_mm": {
+    "left": 20,
+    "right": 20,
+    "top": 20,
+    "bottom": 30
+  },
+  "font": {
+    "family": "Times New Roman",
+    "body_size_pt": 15,
+    "title_size_pt": 20,
+    "page_number_size_pt": 15
+  },
+  "body": {
+    "line_spacing_pt": 18,
+    "first_line_indent_cm": 1.25,
+    "alignment": "justify"
+  },
+  "title": {
+    "alignment": "center",
+    "bold": true
+  },
+  "page_numbers": {
+    "first_numbered_page": 2,
+    "position": "top_center"
+  },
+  "toc": {
+    "title": "Оглавление",
+    "title_size_pt": 18,
+    "entry_size_pt": 15,
+    "line_spacing_pt": 18,
+    "title_space_after_pt": 18,
+    "entry_space_after_pt": 6,
+    "level_2_indent_cm": 0.5,
+    "level_1_bold": true,
+    "field_shading": "never",
+    "max_level": 2
+  },
+  "headings": {
+    "level_1_size_pt": 18,
+    "level_2_size_pt": 15,
+    "line_spacing_pt": 18,
+    "space_before_pt": 12,
+    "space_after_pt": 12,
+    "keep_with_next": true
+  },
+  "lists": {
+    "space_after_pt": 6,
+    "level_1": {
+      "bullet": "–",
+      "marker_position_cm": 1.89,
+      "text_position_cm": 2.52
+    },
+    "level_2": {
+      "bullet": "-",
+      "marker_position_cm": 3.16,
+      "text_position_cm": 3.79
+    }
+  },
+  "footnotes": {
+    "mode": "bottom_of_page",
+    "title": "Сноски",
+    "size_pt": 15,
+    "line_spacing_pt": 18,
+    "url_dot_after_number": true
+  },
+  "line_endings": {
+    "auto_hyphenation": false,
+    "protect_short_words_up_to": 3
+  }
+}
